@@ -1,3 +1,10 @@
+Welcome to the rahnight_bluelight.com wiki!
+
+-
+
+[home] [t-bot-ultimate-plus-plus-0.0.1v](https://github.com/RahNightBlueLight/t-bot-ultimate-plus-plus-0.0.1v)
+
+-
 # t-bot ultimate plus plus 0.0.1v
 -
 it alpha test for Tbolt ultimate Plus + update 0.0.1v :  
